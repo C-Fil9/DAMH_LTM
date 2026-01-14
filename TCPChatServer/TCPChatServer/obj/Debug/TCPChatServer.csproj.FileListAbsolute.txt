@@ -1,0 +1,10 @@
+D:\STUDY\DAMH_LTM\TCPChatServer\TCPChatServer\bin\Debug\TCPChatServer.exe.config
+D:\STUDY\DAMH_LTM\TCPChatServer\TCPChatServer\bin\Debug\TCPChatServer.exe
+D:\STUDY\DAMH_LTM\TCPChatServer\TCPChatServer\bin\Debug\TCPChatServer.pdb
+D:\STUDY\DAMH_LTM\TCPChatServer\TCPChatServer\obj\Debug\TCPChatServer.csproj.AssemblyReference.cache
+D:\STUDY\DAMH_LTM\TCPChatServer\TCPChatServer\obj\Debug\TCPChatServer.Form1.resources
+D:\STUDY\DAMH_LTM\TCPChatServer\TCPChatServer\obj\Debug\TCPChatServer.Properties.Resources.resources
+D:\STUDY\DAMH_LTM\TCPChatServer\TCPChatServer\obj\Debug\TCPChatServer.csproj.GenerateResource.cache
+D:\STUDY\DAMH_LTM\TCPChatServer\TCPChatServer\obj\Debug\TCPChatServer.csproj.CoreCompileInputs.cache
+D:\STUDY\DAMH_LTM\TCPChatServer\TCPChatServer\obj\Debug\TCPChatServer.exe
+D:\STUDY\DAMH_LTM\TCPChatServer\TCPChatServer\obj\Debug\TCPChatServer.pdb

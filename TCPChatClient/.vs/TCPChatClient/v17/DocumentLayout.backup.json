@@ -1,0 +1,52 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\STUDY\\DAMH_LTM\\TCPChatClient\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4C7262D9-9280-4784-9522-AB047E7F98CA}|TCPChatClient\\TCPChatClient.csproj|d:\\study\\damh_ltm\\tcpchatclient\\tcpchatclient\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C7262D9-9280-4784-9522-AB047E7F98CA}|TCPChatClient\\TCPChatClient.csproj|solutionrelative:tcpchatclient\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C7262D9-9280-4784-9522-AB047E7F98CA}|TCPChatClient\\TCPChatClient.csproj|D:\\STUDY\\DAMH_LTM\\TCPChatClient\\tcpchatclient\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4C7262D9-9280-4784-9522-AB047E7F98CA}|TCPChatClient\\TCPChatClient.csproj|solutionrelative:tcpchatclient\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\STUDY\\DAMH_LTM\\TCPChatClient\\TCPChatClient\\Form1.cs",
+              "RelativeDocumentMoniker": "TCPChatClient\\Form1.cs",
+              "ToolTip": "D:\\STUDY\\DAMH_LTM\\TCPChatClient\\TCPChatClient\\Form1.cs",
+              "RelativeToolTip": "TCPChatClient\\Form1.cs",
+              "ViewState": "AQIAALEAAAAAAAAAAAAAAL4AAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-16T16:23:40.881Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\STUDY\\DAMH_LTM\\TCPChatClient\\TCPChatClient\\Form1.cs",
+              "RelativeDocumentMoniker": "TCPChatClient\\Form1.cs",
+              "ToolTip": "D:\\STUDY\\DAMH_LTM\\TCPChatClient\\TCPChatClient\\Form1.cs [Design]",
+              "RelativeToolTip": "TCPChatClient\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-16T16:16:25.338Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

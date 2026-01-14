@@ -1,0 +1,10 @@
+D:\STUDY\DAMH_LTM\TCPChatClient\TCPChatClient\bin\Debug\TCPChatClient.exe.config
+D:\STUDY\DAMH_LTM\TCPChatClient\TCPChatClient\bin\Debug\TCPChatClient.exe
+D:\STUDY\DAMH_LTM\TCPChatClient\TCPChatClient\bin\Debug\TCPChatClient.pdb
+D:\STUDY\DAMH_LTM\TCPChatClient\TCPChatClient\obj\Debug\TCPChatClient.csproj.AssemblyReference.cache
+D:\STUDY\DAMH_LTM\TCPChatClient\TCPChatClient\obj\Debug\TCPChatClient.Form1.resources
+D:\STUDY\DAMH_LTM\TCPChatClient\TCPChatClient\obj\Debug\TCPChatClient.Properties.Resources.resources
+D:\STUDY\DAMH_LTM\TCPChatClient\TCPChatClient\obj\Debug\TCPChatClient.csproj.GenerateResource.cache
+D:\STUDY\DAMH_LTM\TCPChatClient\TCPChatClient\obj\Debug\TCPChatClient.csproj.CoreCompileInputs.cache
+D:\STUDY\DAMH_LTM\TCPChatClient\TCPChatClient\obj\Debug\TCPChatClient.exe
+D:\STUDY\DAMH_LTM\TCPChatClient\TCPChatClient\obj\Debug\TCPChatClient.pdb
